@@ -86,4 +86,20 @@ export const CORRECTIONS = [
     source: 'Principles of Real Estate 2 textbook',
     priority: 'high',
   },
+  {
+    id: 'joint-tenancy-unities',
+    topic: 'Joint Tenancy — Four Unities',
+    wrong: 'DUST with "D" for Divestiture',
+    correct: 'The four unities are Time, Title, Interest, and Possession (TTIP). "Divestiture" is not a standard unity. All four must be present for joint tenancy to exist.',
+    source: 'General real estate law / Cornell LII / Champions textbook',
+    priority: 'high',
+  },
+  {
+    id: 'recovery-trust-per-transaction',
+    topic: 'Recovery Trust Account — Limit Terminology',
+    wrong: '"$125,000 per lawsuit"',
+    correct: 'Per Texas Occupations Code §1101.610: $125,000 per transaction (not per lawsuit). A single transaction may have multiple claimants, but total payout is capped at $125,000.',
+    source: 'Texas Occupations Code §1101.610',
+    priority: 'medium',
+  },
 ];
