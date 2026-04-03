@@ -3,35 +3,44 @@
  * QC'd against Champions School of Real Estate 2025 textbooks.
  * See corrections.js for exam-accuracy overrides.
  *
- * STATUS: QC complete — all corrections applied, content verified.
+ * STATUS: QC complete - all corrections applied, content verified.
  */
 
 export const FLASHCARDS = [
+  // === EXAM OVERVIEW ===
+  {
+    id: 'fc-000',
+    course: 'overview',
+    front: 'What is the structure of the Texas Real Estate Sales Agent exam?',
+    back: 'The Pearson VUE exam has two portions: (1) National portion - 80 scored questions (+ 5 unscored pretest). (2) State portion - 30 scored questions (+ 5 unscored pretest). Passing score: 56/80 national (70%), 21/30 state (70%). Total time: 150 minutes national, 90 minutes state.',
+    examTip: 'State portion = 30 scored questions - NOT 40. Common trap answer.',
+  },
+
   // === PRINCIPLES OF REAL ESTATE 1 ===
   {
     id: 'fc-001',
     course: 'prin1',
     front: 'What is the Bundle of Rights?',
     back: 'Four rights of property ownership: (1) Right to Use, (2) Right to Sell/Convey, (3) Right to Pledge/Mortgage, (4) Right to Give Away/Will.',
-    examTip: 'Exam uses 4 rights per Champions prep book — not 5.',
+    examTip: 'Exam uses 4 rights per Champions prep book - not 5.',
   },
   {
     id: 'fc-002',
     course: 'prin1',
     front: 'What are the four government powers over real property? (PETE)',
-    back: 'Police Power — zoning, building codes, regulations. Eminent Domain — government takes private property for public use with just compensation. Taxation — ad valorem and special assessments. Escheat — property reverts to the state if the owner dies without heirs or a will.',
+    back: 'Police Power - zoning, building codes, regulations. Eminent Domain - government takes private property for public use with just compensation. Taxation - ad valorem and special assessments. Escheat - property reverts to the state if the owner dies without heirs or a will.',
   },
   {
     id: 'fc-003',
     course: 'prin1',
     front: 'What is the MARIA test for fixtures?',
-    back: 'Method of Attachment — how the item is affixed. Adaptability — whether the item is integral to the property. Relationship of the Parties — buyer/seller vs. landlord/tenant. Intention of the Parties — was it meant to be permanent? Agreement of the Parties — the most important factor; what the parties agree upon controls.',
+    back: 'Method of Attachment - how the item is affixed. Adaptability - whether the item is integral to the property. Relationship of the Parties - buyer/seller vs. landlord/tenant. Intention of the Parties - was it meant to be permanent? Agreement of the Parties - the most important factor; what the parties agree upon controls.',
   },
   {
     id: 'fc-004',
     course: 'prin1',
     front: 'What are the four unities required for Joint Tenancy? (TTIP)',
-    back: 'Time — all owners acquire interest at the same time. Title — all owners receive title by the same instrument. Interest — all owners hold equal shares. Possession — all owners have equal right to possess the whole property.',
+    back: 'Time - all owners acquire interest at the same time. Title - all owners receive title by the same instrument. Interest - all owners hold equal shares. Possession - all owners have equal right to possess the whole property.',
     examTip: 'All four unities must be present. If any unity is broken, joint tenancy converts to tenancy in common.',
   },
   {
@@ -44,31 +53,31 @@ export const FLASHCARDS = [
     id: 'fc-006',
     course: 'prin1',
     front: 'What is an easement appurtenant?',
-    back: 'An easement attached to a parcel of land that benefits one property (dominant estate) at the expense of another (servient estate). Runs with the land — transfers automatically when the property is sold.',
+    back: 'An easement attached to a parcel of land that benefits one property (dominant estate) at the expense of another (servient estate). Runs with the land - transfers automatically when the property is sold.',
   },
   {
     id: 'fc-007',
     course: 'prin1',
     front: 'What are the three methods of legal description in Texas?',
-    back: 'Metes and Bounds — begins at a Point of Beginning (POB), uses directions and distances, returns to POB. Lot and Block — references a recorded plat in county records. Government (Rectangular) Survey — uses principal meridians and baselines; not commonly used in Texas.',
+    back: 'Metes and Bounds - begins at a Point of Beginning (POB), uses directions and distances, returns to POB. Lot and Block - references a recorded plat in county records. Government (Rectangular) Survey - uses principal meridians and baselines; not commonly used in Texas.',
   },
   {
     id: 'fc-008',
     course: 'prin1',
     front: 'What are freehold estates?',
-    back: 'Estates of indefinite duration involving ownership. Fee Simple Absolute — highest form of ownership, inheritable, indefinite duration. Fee Simple Defeasible — ownership with conditions; can be lost if conditions are violated. Life Estate — ownership limited to the lifetime of a specified person.',
+    back: 'Estates of indefinite duration involving ownership. Fee Simple Absolute - highest form of ownership, inheritable, indefinite duration. Fee Simple Defeasible - ownership with conditions; can be lost if conditions are violated. Life Estate - ownership limited to the lifetime of a specified person.',
   },
   {
     id: 'fc-009',
     course: 'prin1',
     front: 'What are leasehold estates?',
-    back: 'Estates involving possession but not ownership. Estate for Years — definite start and end date, no notice needed to terminate. Periodic Tenancy — renews automatically (e.g., month-to-month), requires notice to terminate. Estate at Will — no fixed term, either party can terminate. Estate at Sufferance — tenant stays after lease expires without permission.',
+    back: 'Estates involving possession but not ownership. Estate for Years - definite start and end date, no notice needed to terminate. Periodic Tenancy - renews automatically (e.g., month-to-month), requires notice to terminate. Estate at Will - no fixed term, either party can terminate. Estate at Sufferance - tenant stays after lease expires without permission.',
   },
   {
     id: 'fc-010',
     course: 'prin1',
     front: 'What is the difference between a lien and an encumbrance?',
-    back: 'An encumbrance is any claim, interest, or right that limits the fee simple title. A lien is a specific type of encumbrance — a financial claim against property to secure payment of a debt. All liens are encumbrances, but not all encumbrances are liens (e.g., easements, deed restrictions).',
+    back: 'An encumbrance is any claim, interest, or right that limits the fee simple title. A lien is a specific type of encumbrance - a financial claim against property to secure payment of a debt. All liens are encumbrances, but not all encumbrances are liens (e.g., easements, deed restrictions).',
   },
   {
     id: 'fc-011',
@@ -78,18 +87,98 @@ export const FLASHCARDS = [
     examTip: 'Income vs. appreciation distinction is heavily tested.',
   },
 
+  // --- Additional Principles 1 cards (chapters not yet covered) ---
+  {
+    id: 'fc-012',
+    course: 'prin1',
+    front: 'What is an easement in gross?',
+    back: 'An easement that benefits a person or company rather than a parcel of land. There is no dominant estate - only a servient estate. Example: utility company easement to run power lines across your property. Commercial easements in gross are transferable; personal easements in gross generally are not.',
+  },
+  {
+    id: 'fc-013',
+    course: 'prin1',
+    front: 'What are deed restrictions (restrictive covenants)?',
+    back: 'Private limitations on the use of land, typically imposed by a developer and recorded in the deed or plat. They run with the land and bind future owners. Enforced by property owners in the subdivision (not the government). More restrictive than zoning - if zoning and deed restrictions conflict, the MORE restrictive rule applies.',
+  },
+  {
+    id: 'fc-014',
+    course: 'prin1',
+    front: 'What is the difference between general liens and specific liens?',
+    back: 'General Lien: attaches to ALL property of the debtor (real and personal). Examples: judgment lien, IRS tax lien. Specific Lien: attaches to ONE specific property. Examples: mortgage/deed of trust, mechanic\'s lien, property tax lien, special assessment.',
+  },
+  {
+    id: 'fc-015',
+    course: 'prin1',
+    front: 'What is the priority order of liens in Texas?',
+    back: '1st: Property tax liens (always superior). 2nd: Special assessments. 3rd: All other liens in chronological order of recording (first to record = first in priority). Exception: mechanic\'s liens relate back to the date work began, which can give them priority over later-recorded liens.',
+  },
+  {
+    id: 'fc-016',
+    course: 'prin1',
+    front: 'What is the homestead exemption in Texas?',
+    back: 'Texas Constitution protects a homestead from forced sale by most creditors. Urban homestead: up to 10 acres. Rural homestead: up to 200 acres (family) or 100 acres (single). Exceptions (can still foreclose): purchase money liens, property taxes, home equity loans, mechanic\'s liens (with proper contract), and HOA assessments.',
+  },
+  {
+    id: 'fc-017',
+    course: 'prin1',
+    front: 'What is an executed contract vs. an executory contract?',
+    back: 'Executed Contract: all parties have fully performed their obligations - the contract is complete. Executory Contract: one or more obligations remain to be performed. A signed real estate sales contract is executory until closing; after closing, it is executed.',
+  },
+  {
+    id: 'fc-018',
+    course: 'prin1',
+    front: 'What are the key federal laws affecting real estate? (Fair Housing)',
+    back: 'Fair Housing Act (Title VIII of Civil Rights Act 1968): prohibits discrimination based on race, color, religion, national origin, sex, familial status, and disability (7 protected classes). Applies to sale, rental, financing, and advertising of housing. Exemptions: owner-occupied buildings with ≤4 units, single-family homes sold without a broker (with conditions). NO exemption for race discrimination.',
+  },
+  {
+    id: 'fc-019',
+    course: 'prin1',
+    front: 'What are the essential elements of a real estate closing?',
+    back: 'Closing (settlement) transfers title from seller to buyer. Key steps: (1) Title search and title insurance issuance. (2) Proration of taxes, insurance, HOA dues. (3) Execution and delivery of the deed. (4) Disbursement of funds. (5) Recording of deed and deed of trust at county clerk\'s office. In Texas, closings are typically handled by title companies.',
+  },
+  {
+    id: 'fc-110',
+    course: 'prin1',
+    front: 'What are appurtenances?',
+    back: 'Rights, privileges, and improvements that belong to and pass with the transfer of real property. Examples: easements appurtenant, water rights, air rights, mineral rights (unless previously severed), and fixtures. Appurtenances "run with the land" - they transfer automatically with the deed.',
+  },
+  {
+    id: 'fc-111',
+    course: 'prin1',
+    front: 'What is a life estate?',
+    back: 'A freehold estate limited in duration to the life of a specified person (the life tenant). The life tenant has full use and possession but cannot commit waste (permanent damage). Upon the life tenant\'s death, the property passes to the remainderman (named in the deed) or reverts to the original grantor (reversion). A life estate is NOT inheritable.',
+  },
+  {
+    id: 'fc-112',
+    course: 'prin1',
+    front: 'What is the difference between a mortgage state and a deed-of-trust state?',
+    back: 'Texas is a DEED OF TRUST state (also called a lien theory state). In a deed of trust, the borrower conveys bare legal title to a trustee; the borrower retains equitable title. In a mortgage state, only two parties are involved (borrower and lender). The key difference: deed of trust allows non-judicial foreclosure (faster), while mortgages typically require judicial foreclosure.',
+  },
+  {
+    id: 'fc-113',
+    course: 'prin1',
+    front: 'What is the difference between voluntary and involuntary liens?',
+    back: 'Voluntary Lien: placed with the owner\'s consent. Example: mortgage/deed of trust. Involuntary Lien: placed without the owner\'s consent. Examples: property tax lien, mechanic\'s lien, judgment lien, IRS lien. Property tax liens are always involuntary and always have the highest priority.',
+  },
+  {
+    id: 'fc-114',
+    course: 'prin1',
+    front: 'What is tenancy in common?',
+    back: 'A form of co-ownership where each owner holds an undivided fractional interest. Key features: (1) No right of survivorship - interest passes to heirs. (2) Shares can be unequal. (3) Each owner can sell, mortgage, or will their share independently. (4) Only one unity required: possession (all owners can use the entire property). This is the DEFAULT form of co-ownership in Texas if not specified.',
+  },
+
   // === PRINCIPLES OF REAL ESTATE 2 ===
   {
     id: 'fc-020',
     course: 'prin2',
     front: 'What are the three approaches to value in appraisal?',
-    back: '(1) Sales Comparison (Market) Approach — compares subject to similar recently sold properties; most common for residential. (2) Cost Approach — land value + replacement cost minus depreciation; best for unique or new properties. (3) Income Approach — based on income the property generates; best for investment/commercial property.',
+    back: '(1) Sales Comparison (Market) Approach - compares subject to similar recently sold properties; most common for residential. (2) Cost Approach - land value + replacement cost minus depreciation; best for unique or new properties. (3) Income Approach - based on income the property generates; best for investment/commercial property.',
   },
   {
     id: 'fc-021',
     course: 'prin2',
     front: 'Sales Comparison Approach requirements?',
-    back: 'Requires 3–5 arm\'s-length sales no more than 6 months old. Adjustments are always made TO the comparable, not the subject. If the comp is superior, subtract; if the comp is inferior, add (CBS — Comp Better Subtract).',
+    back: 'Requires 3–5 arm\'s-length sales no more than 6 months old. Adjustments are always made TO the comparable, not the subject. If the comp is superior, subtract; if the comp is inferior, add (CBS - Comp Better Subtract).',
     examTip: 'Key distinction: adjust the COMP, not the subject.',
   },
   {
@@ -103,13 +192,13 @@ export const FLASHCARDS = [
     id: 'fc-023',
     course: 'prin2',
     front: 'What is ad valorem taxation?',
-    back: '"According to value" — property taxes are assessed based on the appraised value of the property multiplied by the tax rate. Tax = Assessed Value × Tax Rate. In Texas, property is appraised by the county appraisal district.',
+    back: '"According to value" - property taxes are assessed based on the appraised value of the property multiplied by the tax rate. Tax = Assessed Value × Tax Rate. In Texas, property is appraised by the county appraisal district.',
   },
   {
     id: 'fc-024',
     course: 'prin2',
     front: 'What is the difference between a general warranty deed and a special warranty deed?',
-    back: 'General Warranty Deed: grantor warrants against ALL defects in title, even those that arose before their ownership. Provides the most protection to the grantee. Special Warranty Deed: grantor only warrants against defects arising DURING their period of ownership. Quitclaim Deed: no warranties at all — transfers whatever interest the grantor has, if any.',
+    back: 'General Warranty Deed: grantor warrants against ALL defects in title, even those that arose before their ownership. Provides the most protection to the grantee. Special Warranty Deed: grantor only warrants against defects arising DURING their period of ownership. Quitclaim Deed: no warranties at all - transfers whatever interest the grantor has, if any.',
   },
   {
     id: 'fc-025',
@@ -121,7 +210,113 @@ export const FLASHCARDS = [
     id: 'fc-026',
     course: 'prin2',
     front: 'What is depreciation in real estate appraisal?',
-    back: 'Loss in value from any cause. Three types: (1) Physical deterioration — wear and tear (curable or incurable). (2) Functional obsolescence — outdated design or features (e.g., single bathroom in a 4-bedroom home). (3) External (economic) obsolescence — factors outside the property (e.g., highway noise); always incurable.',
+    back: 'Loss in value from any cause. Three types: (1) Physical deterioration - wear and tear (curable or incurable). (2) Functional obsolescence - outdated design or features (e.g., single bathroom in a 4-bedroom home). (3) External (economic) obsolescence - factors outside the property (e.g., highway noise); always incurable.',
+  },
+
+  // --- Additional Principles 2 cards ---
+  {
+    id: 'fc-027',
+    course: 'prin2',
+    front: 'What is the Cost Approach to value?',
+    back: 'Value = Land Value + Replacement/Reproduction Cost − Depreciation. Best used for: new construction, unique properties (churches, schools), and properties with no comparable sales. Replacement cost = cost to build a similar structure with modern materials. Reproduction cost = cost to build an exact replica.',
+  },
+  {
+    id: 'fc-028',
+    course: 'prin2',
+    front: 'What is the Income Approach to value?',
+    back: 'Used for investment/commercial property. Value = Net Operating Income (NOI) ÷ Capitalization Rate. NOI = Gross Income − Vacancy/Collection Losses − Operating Expenses (NOT debt service). Higher cap rate = higher risk = lower value. The cap rate reflects the investor\'s required rate of return.',
+  },
+  {
+    id: 'fc-029',
+    course: 'prin2',
+    front: 'What is the difference between market value and market price?',
+    back: 'Market Value = the most probable price a property SHOULD bring in a competitive, open market (an estimate/opinion). Market Price = the actual amount a property SOLD for (a fact). They are not always the same - a distressed sale may produce a market price below market value.',
+  },
+  {
+    id: 'fc-030',
+    course: 'prin2',
+    front: 'What are the requirements for an arm\'s-length transaction?',
+    back: 'A transaction between unrelated parties acting in their own self-interest, with no undue pressure. Requirements: (1) Both parties are informed. (2) Neither party is under duress. (3) Property is exposed to the market for a reasonable time. (4) Payment is in cash or equivalent. (5) No special financing concessions.',
+  },
+  {
+    id: 'fc-031',
+    course: 'prin2',
+    front: 'What are the three types of depreciation?',
+    back: 'Physical Deterioration - wear and tear (curable: deferred maintenance; incurable: structural issues). Functional Obsolescence - outdated features or poor design (curable: can be economically fixed; incurable: too costly to fix). External (Economic) Obsolescence - factors outside the property (highway noise, factory next door) - ALWAYS incurable because the owner has no control over external factors.',
+  },
+  {
+    id: 'fc-032',
+    course: 'prin2',
+    front: 'What is title insurance?',
+    back: 'A one-time premium paid at closing that protects against losses from defects in title that existed BEFORE the policy date. Owner\'s Policy: protects the buyer. Lender\'s (Mortgagee) Policy: protects the lender (required for most loans). In Texas, title insurance rates are set by the Texas Department of Insurance - not negotiable.',
+  },
+  {
+    id: 'fc-033',
+    course: 'prin2',
+    front: 'What are the Fair Housing Act\'s seven protected classes?',
+    back: 'Race, Color, Religion, National Origin, Sex, Familial Status (families with children under 18), and Disability (Handicap). The original 1968 act covered race, color, religion, and national origin. The 1974 amendment added sex. The 1988 Fair Housing Amendments Act added familial status and disability.',
+    examTip: 'There is NO exemption for race - even the exemptions for owner-occupied housing do not apply to race discrimination.',
+  },
+  {
+    id: 'fc-034',
+    course: 'prin2',
+    front: 'What are prorations and how are they calculated?',
+    back: 'Prorations divide expenses (taxes, rent, insurance, HOA) between buyer and seller based on the closing date. Seller is responsible through the day of closing. Two methods: (1) 365-day method (actual days). (2) 30-day month/360-day year (statutory method). In Texas, property taxes are paid in arrears, so the seller owes a credit to the buyer at closing.',
+  },
+  {
+    id: 'fc-035',
+    course: 'prin2',
+    front: 'What is a CMA (Comparative Market Analysis)?',
+    back: 'An estimate of a property\'s probable selling price prepared by a real estate agent (NOT an appraisal). Uses recent comparable sales, pending sales, and active listings. A CMA is used to help sellers set a listing price and help buyers determine an offer price. An agent must NOT call a CMA an "appraisal" - only licensed appraisers can perform appraisals.',
+  },
+  {
+    id: 'fc-036',
+    course: 'prin2',
+    front: 'What is the difference between assessed value and appraised value?',
+    back: 'Appraised Value = the county appraisal district\'s estimate of market value for tax purposes. Assessed Value = appraised value minus any applicable exemptions (homestead, over-65, disability). Tax = Assessed Value × Tax Rate. In Texas, the county appraisal district appraises all property annually.',
+  },
+  {
+    id: 'fc-037',
+    course: 'prin2',
+    front: 'What are environmental hazards a real estate agent should know?',
+    back: 'Lead-Based Paint: disclosure required for homes built before 1978 (Residential Lead-Based Paint Hazard Reduction Act). Asbestos: found in older insulation, floor tiles, roofing. Radon: odorless radioactive gas from soil decay. Mold: moisture-related; can affect property value. Underground Storage Tanks (USTs): potential soil/water contamination. Agents must disclose known environmental hazards.',
+  },
+  {
+    id: 'fc-038',
+    course: 'prin2',
+    front: 'What is property management in real estate?',
+    back: 'Managing property on behalf of the owner for compensation. In Texas, property managers must hold a real estate license (unless managing their own property). Key duties: collecting rent, maintaining property, finding tenants, handling evictions, budgeting. The management agreement creates an agency relationship - the manager is an agent of the owner.',
+  },
+  {
+    id: 'fc-039',
+    course: 'prin2',
+    front: 'What are the key real estate investment concepts?',
+    back: 'Appreciation: increase in property value over time. Cash Flow: rental income minus expenses. Leverage: using borrowed money to increase return on investment. Equity: market value minus outstanding debt. 1031 Exchange (tax-deferred): swap like-kind investment properties to defer capital gains tax. Depreciation (tax): residential = 27.5 years straight-line; commercial = 39 years.',
+  },
+  {
+    id: 'fc-115',
+    course: 'prin2',
+    front: 'What is the CBS rule for appraisal adjustments?',
+    back: 'CBS = Comp Better, Subtract. When a comparable property is SUPERIOR to the subject, subtract value from the comp. When a comparable is INFERIOR, add value to the comp. Adjustments are always made TO THE COMPARABLE, never to the subject property. This brings each comp\'s value in line with the subject.',
+    examTip: 'Heavily tested. Remember: adjust the COMP, not the subject.',
+  },
+  {
+    id: 'fc-116',
+    course: 'prin2',
+    front: 'What is the difference between voluntary and involuntary alienation?',
+    back: 'Voluntary Alienation: owner willingly transfers title - by deed (sale/gift), will, or dedication. Involuntary Alienation: title is transferred without the owner\'s consent - by foreclosure, eminent domain (condemnation), adverse possession, escheat, or court order. For a valid deed transfer: must have a competent grantor, identifiable grantee, consideration, legal description, granting clause, and delivery & acceptance.',
+  },
+  {
+    id: 'fc-117',
+    course: 'prin2',
+    front: 'What is adverse possession in Texas?',
+    back: 'A method of acquiring title to property by occupying it for a statutory period. In Texas, the standard period is 10 years of continuous, open, notorious, hostile, and exclusive possession. Shorter periods (3 or 5 years) apply if the possessor has color of title or pays taxes. The possessor must file a lawsuit to quiet title.',
+  },
+  {
+    id: 'fc-118',
+    course: 'prin2',
+    front: 'What are special assessments?',
+    back: 'Taxes levied against specific properties that benefit from a public improvement (sidewalks, sewers, streetlights). Unlike ad valorem taxes, special assessments are based on the benefit to the property, not its value. They create a specific, involuntary lien on the property and have high priority (just after property tax liens).',
   },
 
   // === LAW OF AGENCY ===
@@ -129,14 +324,14 @@ export const FLASHCARDS = [
     id: 'fc-040',
     course: 'agency',
     front: 'What are the fiduciary duties? (OLD CAR)',
-    back: 'Obedience — follow lawful instructions. Loyalty — put the client\'s interests first. Disclosure — reveal all material facts. Confidentiality — protect the client\'s private information. Accountability — account for all money and property. Reasonable Care — exercise competence and diligence.',
+    back: 'Obedience - follow lawful instructions. Loyalty - put the client\'s interests first. Disclosure - reveal all material facts. Confidentiality - protect the client\'s private information. Accountability - account for all money and property. Reasonable Care - exercise competence and diligence.',
   },
   {
     id: 'fc-041',
     course: 'agency',
     front: 'Who can serve as an intermediary in Texas?',
     back: 'ONLY a broker can serve as intermediary. A broker acting as intermediary without appointed associates CANNOT give advice or opinions to either party. A broker WITH appointed associates can have each associate advise their assigned party. Written consent from both parties is required.',
-    examTip: 'Critical: ONLY a broker — never a sales agent. Without appointments = no advice.',
+    examTip: 'Critical: ONLY a broker - never a sales agent. Without appointments = no advice.',
   },
   {
     id: 'fc-042',
@@ -149,7 +344,7 @@ export const FLASHCARDS = [
     id: 'fc-043',
     course: 'agency',
     front: 'When must the IABS (Information About Brokerage Services) be provided?',
-    back: 'At the first substantive dialogue — the first meaningful conversation about a specific property or about a specific buyer\'s needs. Not required for casual contact, open houses (unless substantive dialogue begins), or transactions where the license holder is a principal.',
+    back: 'At the first substantive dialogue - the first meaningful conversation about a specific property or about a specific buyer\'s needs. Not required for casual contact, open houses (unless substantive dialogue begins), or transactions where the license holder is a principal.',
   },
   {
     id: 'fc-044',
@@ -161,13 +356,93 @@ export const FLASHCARDS = [
     id: 'fc-045',
     course: 'agency',
     front: 'What are the types of agency relationships in Texas?',
-    back: 'Single Agency — broker represents only one party (buyer OR seller). Intermediary — broker represents BOTH buyer and seller in the same transaction (with written consent). Subagency — a cooperating broker who represents the seller\'s interests (less common today).',
+    back: 'Single Agency - broker represents only one party (buyer OR seller). Intermediary - broker represents BOTH buyer and seller in the same transaction (with written consent). Subagency - a cooperating broker who represents the seller\'s interests (less common today).',
   },
   {
     id: 'fc-046',
     course: 'agency',
     front: 'What must be disclosed to all parties regardless of representation?',
-    back: 'Material facts that affect the value or desirability of the property. This includes known defects, environmental hazards, and any facts that a reasonable person would want to know. An agent cannot lie or mislead ANY party — even a customer.',
+    back: 'Material facts that affect the value or desirability of the property. This includes known defects, environmental hazards, and any facts that a reasonable person would want to know. An agent cannot lie or mislead ANY party - even a customer.',
+  },
+
+  // --- Additional Agency cards ---
+  {
+    id: 'fc-047',
+    course: 'agency',
+    front: 'How is an agency relationship created?',
+    back: 'Express Agency: created by a written or oral agreement (listing agreement, buyer representation agreement). Implied Agency: created by the actions/conduct of the parties, even without a formal agreement. Ratification: principal approves an agent\'s previously unauthorized acts. Estoppel: principal\'s actions lead a third party to believe an agency exists.',
+  },
+  {
+    id: 'fc-048',
+    course: 'agency',
+    front: 'How is an agency relationship terminated?',
+    back: 'By the Parties: mutual agreement, expiration of the term, completion of purpose, revocation by principal, renunciation by agent. By Operation of Law: death of either party, bankruptcy of either party, destruction of the property, illegality of the purpose. Note: termination does not end the duty of confidentiality.',
+  },
+  {
+    id: 'fc-049',
+    course: 'agency',
+    front: 'What are the requirements to obtain a Texas sales agent license?',
+    back: '(1) Be at least 18 years old. (2) Be a U.S. citizen or lawfully admitted alien. (3) Be a Texas resident (or satisfy reciprocal requirements). (4) Complete 180 hours of pre-licensing education (6 courses × 30 hours). (5) Pass the state and national exams. (6) Be sponsored by a licensed Texas broker. (7) Submit fingerprints for background check.',
+  },
+  {
+    id: 'fc-050',
+    course: 'agency',
+    front: 'What are the grounds for TREC disciplinary action?',
+    back: 'Making a material misrepresentation. Acting negligently or incompetently. Failing to disclose material facts. Commingling funds (mixing client and personal money). Failing to remit earnest money promptly. Practicing without a license. Conviction of a felony or crime involving moral turpitude. Failing to honor a contract. Discriminatory practices.',
+  },
+  {
+    id: 'fc-051',
+    course: 'agency',
+    front: 'What is the Canons of Professional Ethics and Conduct?',
+    back: 'TREC-adopted rules governing license holder behavior. Key requirements: fidelity (loyalty) to the principal, integrity in dealings with all parties, competency in performing duties, consumer information (IABS form), and discriminatory practices prohibition. Violation can result in license suspension or revocation.',
+  },
+  {
+    id: 'fc-052',
+    course: 'agency',
+    front: 'What are the broker\'s responsibilities regarding trust accounts?',
+    back: 'The broker must maintain a trust (escrow) account at a recognized depository in Texas. Earnest money must be deposited promptly (by the close of business on the 2nd working day after receipt). The broker must NOT commingle trust funds with personal or business funds. Proper records must be maintained for at least 4 years.',
+  },
+  {
+    id: 'fc-053',
+    course: 'agency',
+    front: 'What is the difference between a listing agreement and a buyer representation agreement?',
+    back: 'Listing Agreement: employs a broker to market and sell the seller\'s property; types include exclusive right to sell (most common), exclusive agency, and open listing. Buyer Representation Agreement: employs a broker to represent the buyer in finding and purchasing property. Both create agency relationships and establish the broker\'s compensation.',
+  },
+  {
+    id: 'fc-054',
+    course: 'agency',
+    front: 'What is the Seller\'s Disclosure Notice in Texas?',
+    back: 'Texas Property Code §5.008 requires the seller to provide a written disclosure of known property conditions. Must disclose: known defects, previous repairs, environmental hazards, HOA information, and other material facts. Exemptions: foreclosures, court-ordered sales, new construction (builder warranty instead), and transfers between spouses or family members.',
+  },
+  {
+    id: 'fc-055',
+    course: 'agency',
+    front: 'What advertising rules apply to Texas license holders?',
+    back: 'All advertising MUST include the broker\'s name as registered with TREC. A sales agent cannot advertise in their own name - the broker\'s name must be included. On social media, the broker\'s name can be "one click away" (e.g., on a linked profile page). Team names must include the broker\'s name. Misleading advertising is prohibited.',
+  },
+  {
+    id: 'fc-056',
+    course: 'agency',
+    front: 'What is the difference between an employee and an independent contractor in real estate?',
+    back: 'Most sales agents are classified as independent contractors for tax purposes under IRS guidelines. Three requirements: (1) Agent has a current real estate license. (2) Substantially all compensation is based on production (commissions), not hours worked. (3) There is a written agreement stating the agent is an independent contractor. The broker still supervises license-related activities regardless of IC status.',
+  },
+  {
+    id: 'fc-057',
+    course: 'agency',
+    front: 'What is the DTPA and how does it relate to real estate agency?',
+    back: 'The Deceptive Trade Practices - Consumer Protection Act protects consumers from false, misleading, or deceptive business practices. A real estate license holder can be liable under DTPA for: misrepresenting property condition, failing to disclose material defects, making false promises, or engaging in unconscionable actions. Damages: actual damages + attorney\'s fees; up to 3× for knowing/intentional violations.',
+  },
+  {
+    id: 'fc-058',
+    course: 'agency',
+    front: 'What continuing education is required for Texas license renewal?',
+    back: 'Sales agents must complete 18 hours of CE every 2 years for renewal: (1) 8 hours of Legal Update courses (Legal Update I and II, 4 hours each - mandatory). (2) 10 hours of elective CE courses. First renewal also requires 90 hours of SAE (Sales Agent Apprentice Education). Failure to complete CE = license goes inactive.',
+  },
+  {
+    id: 'fc-059',
+    course: 'agency',
+    front: 'What are the three types of listing agreements?',
+    back: 'Exclusive Right to Sell: broker earns commission regardless of who finds the buyer (most common and preferred). Exclusive Agency: broker earns commission only if the broker finds the buyer; owner can sell independently without paying commission. Open Listing: seller can list with multiple brokers; only the broker who procures the buyer earns a commission. Net Listing: illegal in most states due to conflict of interest; agent keeps everything above a minimum price.',
   },
 
   // === LAW OF CONTRACTS ===
@@ -175,27 +450,27 @@ export const FLASHCARDS = [
     id: 'fc-060',
     course: 'contracts',
     front: 'What are the essential elements of a valid contract?',
-    back: 'Competent Parties — legal capacity to contract. Offer and Acceptance (mutual assent) — a meeting of the minds. Legal Purpose — the contract must be for a lawful objective. Consideration — something of value exchanged. For real estate: also requires a legal description of the property.',
+    back: 'Competent Parties - legal capacity to contract. Offer and Acceptance (mutual assent) - a meeting of the minds. Legal Purpose - the contract must be for a lawful objective. Consideration - something of value exchanged. For real estate: also requires a legal description of the property.',
   },
   {
     id: 'fc-061',
     course: 'contracts',
-    front: 'Statute of Frauds — does a contract need to be in writing to be valid?',
+    front: 'Statute of Frauds - does a contract need to be in writing to be valid?',
     back: 'NO. A contract does NOT need to be in writing to be VALID. Writing is required only for ENFORCEABILITY. An oral real estate contract is valid but unenforceable in court. The Statute of Frauds requires certain contracts to be in writing to be enforceable, including real estate contracts, leases over one year, and contracts that cannot be performed within one year.',
     examTip: 'CRITICAL distinction. Heavily tested. Valid ≠ Enforceable.',
   },
   {
     id: 'fc-062',
     course: 'contracts',
-    front: 'Community Property — is income earned on separate property community or separate?',
+    front: 'Community Property - is income earned on separate property community or separate?',
     back: 'Income ON separate property = COMMUNITY property (e.g., rent from a property owned before marriage). However, appreciation in VALUE of separate property remains SEPARATE property. Separate property: owned before marriage, gifts, inheritance, or personal injury settlements.',
-    examTip: 'Income vs. appreciation — know the difference.',
+    examTip: 'Income vs. appreciation - know the difference.',
   },
   {
     id: 'fc-063',
     course: 'contracts',
     front: 'What are the four contract classifications by enforceability?',
-    back: 'Valid — binding and enforceable; all essential elements present. Void — no legal effect from the beginning (e.g., illegal purpose). Voidable — one party has the power to disaffirm (e.g., contract with a minor). Unenforceable — valid but cannot be enforced in court (e.g., oral real estate contract).',
+    back: 'Valid - binding and enforceable; all essential elements present. Void - no legal effect from the beginning (e.g., illegal purpose). Voidable - one party has the power to disaffirm (e.g., contract with a minor). Unenforceable - valid but cannot be enforced in court (e.g., oral real estate contract).',
   },
   {
     id: 'fc-064',
@@ -207,13 +482,139 @@ export const FLASHCARDS = [
     id: 'fc-065',
     course: 'contracts',
     front: 'What are the remedies for breach of contract?',
-    back: 'Rescission — cancel the contract and restore parties to original position. Specific Performance — court orders the breaching party to perform (common in real estate because every property is unique). Liquidated Damages — predetermined amount agreed upon in the contract. Compensatory Damages — money to cover actual losses.',
+    back: 'Rescission - cancel the contract and restore parties to original position. Specific Performance - court orders the breaching party to perform (common in real estate because every property is unique). Liquidated Damages - predetermined amount agreed upon in the contract. Compensatory Damages - money to cover actual losses.',
   },
   {
     id: 'fc-066',
     course: 'contracts',
     front: 'What is the difference between assignment and novation?',
-    back: 'Assignment — transfer of rights/obligations to a third party; original party remains liable unless released. Novation — substitution of a new party for an original party; original party is completely released from liability. Novation requires agreement of all parties.',
+    back: 'Assignment - transfer of rights/obligations to a third party; original party remains liable unless released. Novation - substitution of a new party for an original party; original party is completely released from liability. Novation requires agreement of all parties.',
+  },
+
+  // --- More Agency cards ---
+  {
+    id: 'fc-140',
+    course: 'agency',
+    front: 'What is "substantive dialogue" for IABS purposes?',
+    back: 'A substantive dialogue is the first meaningful conversation about a specific property, a client\'s specific financial or motivational needs, or a specific buyer\'s requirements. It is NOT: casual greetings, open house sign-ins (unless a specific discussion begins), or general questions about the market. The IABS must be provided at or before this point.',
+  },
+  {
+    id: 'fc-141',
+    course: 'agency',
+    front: 'What is the difference between express and implied authority of an agent?',
+    back: 'Express Authority: powers specifically granted in the agency agreement (listing contract, buyer rep agreement). Implied Authority: powers reasonably necessary to carry out express duties (e.g., placing a lockbox, scheduling showings). Apparent Authority: authority a third party reasonably believes the agent has based on the principal\'s conduct. An agent should never exceed their authority.',
+  },
+  {
+    id: 'fc-142',
+    course: 'agency',
+    front: 'What is a procuring cause?',
+    back: 'The uninterrupted series of events that leads to a successful transaction. The broker whose efforts are the procuring cause of the sale is typically entitled to the commission. Factors considered: who initiated contact, who showed the property, who negotiated the deal, and the continuity of the broker\'s efforts. Disputes often arise in open listing or when a buyer changes brokers.',
+  },
+  {
+    id: 'fc-143',
+    course: 'agency',
+    front: 'What are the TREC license types?',
+    back: 'Sales Agent: must be sponsored by a broker; cannot operate independently. Broker: can operate independently; may sponsor sales agents. Broker Associate: holds a broker\'s license but works under another broker. All license holders are regulated by TREC and must follow the License Act and TREC rules.',
+  },
+  {
+    id: 'fc-144',
+    course: 'agency',
+    front: 'What is dual agency and is it legal in Texas?',
+    back: 'Dual agency (one agent representing both buyer and seller) is NOT permitted in Texas. Instead, Texas uses the INTERMEDIARY system. When a broker\'s firm represents both parties, the broker acts as an intermediary (not a dual agent). Key distinction: in dual agency, the same agent serves both parties; in intermediary, the broker manages the transaction and may appoint different associates to advise each party.',
+  },
+
+  // --- Additional Contracts cards ---
+  {
+    id: 'fc-067',
+    course: 'contracts',
+    front: 'What is the parol evidence rule?',
+    back: 'Once a contract is reduced to a final written form, prior or contemporaneous oral agreements that contradict the written terms are generally inadmissible in court. The written contract is presumed to be the complete agreement. Exceptions: fraud, mistake, duress, or ambiguity in the written contract.',
+  },
+  {
+    id: 'fc-068',
+    course: 'contracts',
+    front: 'What is the difference between bilateral and unilateral contracts?',
+    back: 'Bilateral Contract: both parties exchange promises - a promise for a promise. Most real estate contracts are bilateral (e.g., seller promises to convey, buyer promises to pay). Unilateral Contract: one party makes a promise in exchange for the other party\'s performance (e.g., option contract - the seller promises to sell if the buyer exercises the option).',
+  },
+  {
+    id: 'fc-069',
+    course: 'contracts',
+    front: 'What are the types of contract performance?',
+    back: 'Complete (Full) Performance: all terms fully satisfied. Substantial Performance: most terms fulfilled with only minor deviations; may require compensation for deficiencies but contract is not breached. Partial Performance: incomplete; may be evidence of an oral contract under the Statute of Frauds. Non-Performance (Breach): failure to perform without legal excuse.',
+  },
+  {
+    id: 'fc-070',
+    course: 'contracts',
+    front: 'What is an option contract?',
+    back: 'A unilateral contract where a property owner (optionor) grants another party (optionee) the right - but not the obligation - to buy or lease the property within a specified time for a specified price. The option consideration is typically non-refundable. The optionor cannot sell to anyone else during the option period.',
+  },
+  {
+    id: 'fc-071',
+    course: 'contracts',
+    front: 'What is antitrust law and how does it affect real estate?',
+    back: 'The Sherman Antitrust Act prohibits agreements that restrain trade. In real estate, it is ILLEGAL for brokers to: (1) Fix commission rates (price fixing). (2) Divide markets by geography or property type (market allocation). (3) Boycott other brokers or companies (group boycott). (4) Tie services together (tie-in arrangements). Violations: up to $1 million fine and/or 10 years imprisonment.',
+    examTip: 'Commission rates are ALWAYS negotiable. Any statement suggesting a "standard" rate is a red flag.',
+  },
+  {
+    id: 'fc-072',
+    course: 'contracts',
+    front: 'What is the difference between void and voidable contracts?',
+    back: 'Void Contract: has no legal effect from the beginning - cannot be enforced by either party. Examples: contract for illegal purpose, contract with someone adjudicated incompetent. Voidable Contract: valid and binding until the party with the power to disaffirm chooses to do so. Examples: contract with a minor, contract obtained through fraud or duress, contract with intoxicated person.',
+  },
+  {
+    id: 'fc-073',
+    course: 'contracts',
+    front: 'What are the ways a contract can be discharged?',
+    back: 'Performance: full completion of all terms. Agreement: mutual rescission, novation, or modification. Impossibility: destruction of the subject property, death (for personal service contracts), or supervening illegality. Operation of Law: bankruptcy, statute of limitations (4 years in Texas for written contracts), or merger.',
+  },
+  {
+    id: 'fc-074',
+    course: 'contracts',
+    front: 'What are the key provisions of a residential lease in Texas?',
+    back: 'Must identify parties, property, term, and rent amount. Security deposit: must be returned within 30 days after move-out (minus lawful deductions). Landlord must provide written notice before entering (except emergencies). Landlord must make diligent repairs after written notice from tenant. Tenant cannot withhold rent in Texas (except in limited repair situations under TX Property Code §92.056).',
+  },
+  {
+    id: 'fc-075',
+    course: 'contracts',
+    front: 'What is specific performance as a contract remedy?',
+    back: 'A court order requiring the breaching party to fulfill their contractual obligations. Most common in real estate because every property is considered unique (no adequate substitute exists). Typically available to buyers - a court can order the seller to convey the property. Courts rarely grant specific performance to force a buyer to purchase.',
+  },
+  {
+    id: 'fc-076',
+    course: 'contracts',
+    front: 'What are liquidated damages in a real estate contract?',
+    back: 'A predetermined amount agreed upon in the contract that will serve as damages if one party breaches. In many real estate contracts, the earnest money deposit serves as liquidated damages if the buyer defaults. Must be a reasonable estimate of actual damages at the time of contracting - cannot be a penalty.',
+  },
+  {
+    id: 'fc-077',
+    course: 'contracts',
+    front: 'What is a counteroffer?',
+    back: 'A response to an offer that changes the terms of the original offer. A counteroffer is a REJECTION of the original offer and creates a NEW offer. The original offeror becomes the offeree and can accept, reject, or counter. The original offer is dead - it cannot be accepted later unless re-offered. Multiple counteroffers can go back and forth until acceptance or final rejection.',
+  },
+  {
+    id: 'fc-078',
+    course: 'contracts',
+    front: 'What is the Texas Property Code regarding security deposits?',
+    back: 'Landlord must return the security deposit within 30 days after the tenant surrenders the premises. Landlord may deduct for damages beyond normal wear and tear, and unpaid rent. Landlord must provide an itemized list of deductions. If landlord fails to return deposit or provide itemized list within 30 days, landlord may be liable for 3× the deposit amount plus $100 and attorney\'s fees.',
+  },
+  {
+    id: 'fc-079',
+    course: 'contracts',
+    front: 'What constitutes a "meeting of the minds" (mutual assent)?',
+    back: 'Both parties must agree to the same terms at the same time. Requires a valid offer by one party and unconditional acceptance by the other. If the acceptance changes any terms, it becomes a counteroffer (not acceptance). Mutual assent can be destroyed by: mistake (mutual or unilateral), fraud, misrepresentation, duress, or undue influence.',
+  },
+  {
+    id: 'fc-119',
+    course: 'contracts',
+    front: 'What is the DTPA statute of limitations and damage caps?',
+    back: 'Statute of Limitations: 2 years from the date the consumer discovered or should have discovered the deceptive act. Damages: (1) Actual damages + court costs + attorney\'s fees for any violation. (2) Up to 3× actual damages for KNOWING violations. (3) Up to 3× actual damages for INTENTIONAL violations. A "consumer" is anyone who seeks or acquires goods or services.',
+    examTip: 'The 2-year period runs from DISCOVERY, not from when the act occurred.',
+  },
+  {
+    id: 'fc-120',
+    course: 'contracts',
+    front: 'What are the key differences between a lease and a license?',
+    back: 'Lease: creates an estate in land (leasehold); tenant has exclusive possession; requires consideration; can be recorded; transfers an interest in real property. License: personal privilege to use another\'s land (e.g., ticket to a concert, permission to hunt); no estate created; revocable at any time; NOT an interest in real property; does not run with the land.',
   },
 
   // === PROMULGATED CONTRACT FORMS ===
@@ -222,7 +623,7 @@ export const FLASHCARDS = [
     course: 'forms',
     front: 'When must earnest money and the option fee be delivered?',
     back: 'Within 3 days after the effective date of the contract. If the deadline falls on a weekend or legal holiday, it extends to the next business day.',
-    examTip: 'NOT "2nd working day" — that is a common wrong answer.',
+    examTip: 'NOT "2nd working day" - that is a common wrong answer.',
   },
   {
     id: 'fc-081',
@@ -240,7 +641,7 @@ export const FLASHCARDS = [
     id: 'fc-083',
     course: 'forms',
     front: 'Who promulgates contract forms in Texas?',
-    back: 'The Texas Real Estate Commission (TREC) promulgates (officially approves and publishes) the forms. The Broker-Lawyer Committee — composed of 6 brokers, 6 lawyers, and 1 public member — drafts and revises the forms. License holders must use promulgated forms when they exist for a transaction type.',
+    back: 'The Texas Real Estate Commission (TREC) promulgates (officially approves and publishes) the forms. The Broker-Lawyer Committee - composed of 6 brokers, 6 lawyers, and 1 public member - drafts and revises the forms. License holders must use promulgated forms when they exist for a transaction type.',
   },
   {
     id: 'fc-084',
@@ -258,7 +659,125 @@ export const FLASHCARDS = [
     id: 'fc-086',
     course: 'forms',
     front: 'What are the key addenda to the TREC residential contract?',
-    back: 'Third Party Financing Addendum — terms for buyer\'s loan. Seller Financing Addendum — when seller carries the note. Loan Assumption Addendum — buyer assumes seller\'s existing loan. Non-Realty Items Addendum — personal property included in the sale. Property Subject to Mandatory Membership in a POA.',
+    back: 'Third Party Financing Addendum - terms for buyer\'s loan. Seller Financing Addendum - when seller carries the note. Loan Assumption Addendum - buyer assumes seller\'s existing loan. Non-Realty Items Addendum - personal property included in the sale. Property Subject to Mandatory Membership in a POA.',
+  },
+
+  // --- More Contracts cards ---
+  {
+    id: 'fc-145',
+    course: 'contracts',
+    front: 'What is an express contract vs. an implied contract?',
+    back: 'Express Contract: terms are stated explicitly (written or oral). Most real estate contracts are express and written. Implied Contract: terms are inferred from the actions or conduct of the parties, not stated. Example: ordering food at a restaurant implies a contract to pay. An implied contract has the same legal force as an express contract.',
+  },
+  {
+    id: 'fc-146',
+    course: 'contracts',
+    front: 'What is the "time is of the essence" clause?',
+    back: 'A clause stating that all deadlines in the contract are strict and must be met exactly. Failure to perform by the specified date is a material breach. In Texas TREC contracts, time is generally considered of the essence. If a deadline falls on a Saturday, Sunday, or legal holiday, it typically extends to the next business day (for performance).',
+  },
+  {
+    id: 'fc-147',
+    course: 'contracts',
+    front: 'What is a contingency in a real estate contract?',
+    back: 'A condition that must be met before the contract becomes binding or before a party is obligated to perform. Common contingencies: financing approval, property inspection, appraisal meeting or exceeding the sales price, sale of buyer\'s current home, and title review. If a contingency is not satisfied, the affected party can typically terminate without penalty.',
+  },
+
+  // --- Additional Forms cards ---
+  {
+    id: 'fc-087',
+    course: 'forms',
+    front: 'What is the structure of the TREC One to Four Family Residential Contract?',
+    back: 'The contract has 24 paragraphs covering: Parties (¶1), Property (¶2), Sales Price (¶3), Financing (¶4), Earnest Money (¶5), Title Policy (¶6), Property Condition (¶7), Broker\'s Fees (¶8), Closing (¶9), Possession (¶10), Special Provisions (¶11), Settlement & Other Expenses (¶12), Prorations (¶13), and more. All blanks must be filled in; "N/A" or "0" for inapplicable items.',
+  },
+  {
+    id: 'fc-088',
+    course: 'forms',
+    front: 'What is the difference between an addendum and an amendment?',
+    back: 'Addendum: added to the contract at the time of execution to modify or add terms. Becomes part of the original contract. Example: Third Party Financing Addendum. Amendment: changes the contract AFTER it has been executed. Requires agreement of all parties. Uses TREC Amendment form. Example: extending the closing date after the contract is signed.',
+  },
+  {
+    id: 'fc-089',
+    course: 'forms',
+    front: 'What is the Third Party Financing Addendum?',
+    back: 'Used when the buyer is obtaining a loan from a third-party lender (most common addendum). Specifies: loan type (conventional, FHA, VA), loan amount, interest rate, term, and financing approval deadline. If buyer cannot obtain financing approval by the deadline, buyer may terminate and receive a refund of earnest money.',
+  },
+  {
+    id: 'fc-090',
+    course: 'forms',
+    front: 'What is the Seller\'s Disclosure of Property Condition (TREC form)?',
+    back: 'Required by Texas Property Code §5.008. Seller must disclose known material defects and conditions. Covers: structural components, roof, plumbing, electrical, HVAC, appliances, flood history, previous repairs, environmental hazards, and property in a flood zone. Seller is NOT required to inspect - only disclose what is KNOWN.',
+  },
+  {
+    id: 'fc-091',
+    course: 'forms',
+    front: 'What happens if an agent fills in legal language in Special Provisions (¶11)?',
+    back: 'This constitutes the unauthorized practice of law. The agent could face TREC disciplinary action and potential legal liability. Agents may only insert factual statements and business details in ¶11 (e.g., "Seller to leave washer and dryer"). Complex legal provisions require an attorney-drafted addendum.',
+  },
+  {
+    id: 'fc-092',
+    course: 'forms',
+    front: 'What is the Property Subject to Mandatory Membership in a POA Addendum?',
+    back: 'Required when the property is in a subdivision with a mandatory property owners\' association (HOA/POA). Buyer has the right to review the HOA resale certificate and governing documents. Buyer may terminate within a specified period after receiving the subdivision information. Addresses: assessments, restrictions, and buyer\'s right to review association documents.',
+  },
+  {
+    id: 'fc-093',
+    course: 'forms',
+    front: 'What are the Broker-Lawyer Committee composition and functions?',
+    back: 'Composition: 6 real estate brokers (appointed by TREC), 6 attorneys (appointed by the State Bar of Texas), and 1 public member (appointed by the governor). Function: drafts and revises contract forms that TREC then promulgates. The committee does NOT have the authority to promulgate forms - only TREC can do that.',
+  },
+  {
+    id: 'fc-094',
+    course: 'forms',
+    front: 'When are license holders NOT required to use TREC promulgated forms?',
+    back: 'Exceptions: (1) Transactions where the buyer and seller negotiate their own contracts (no agent involved). (2) When an attorney prepares or approves the contract. (3) Transactions involving foreclosures, court orders, or government entities. (4) When no TREC form exists for the specific transaction type (e.g., commercial transactions). (5) When the parties agree to use a form prepared by an attorney.',
+  },
+  {
+    id: 'fc-095',
+    course: 'forms',
+    front: 'What is the Non-Realty Items Addendum?',
+    back: 'Used to include personal property (non-realty items) in the sale. Examples: refrigerator, washer/dryer, outdoor furniture, window treatments. Without this addendum, personal property is NOT included in the sale. The addendum specifies the items, their condition, and whether there is additional consideration.',
+  },
+  {
+    id: 'fc-096',
+    course: 'forms',
+    front: 'What is the Seller Financing Addendum?',
+    back: 'Used when the seller carries back part or all of the financing. Must specify: loan amount, interest rate, monthly payment, loan term, and whether there is a balloon payment. The buyer must provide a credit report and financial statement to the seller. Seller retains a vendor\'s lien (or deed of trust lien) to secure the note.',
+  },
+  {
+    id: 'fc-097',
+    course: 'forms',
+    front: 'What is Paragraph 7 (Property Condition) of the TREC contract?',
+    back: 'Addresses the condition of the property. Seller agrees to maintain the property through closing. Includes the option period for inspections. If repairs are needed, buyer and seller negotiate who pays. Casualty loss provision: if the property is damaged before closing, buyer can terminate or proceed with insurance proceeds. Seller must disclose all known conditions.',
+  },
+  {
+    id: 'fc-098',
+    course: 'forms',
+    front: 'What is the Loan Assumption Addendum?',
+    back: 'Used when the buyer assumes the seller\'s existing loan. The buyer takes over the seller\'s loan balance, terms, and payments. Lender approval is usually required (due to alienation/due-on-sale clause). Buyer must qualify with the existing lender. The seller may or may not be released from liability depending on whether a novation is obtained.',
+  },
+  {
+    id: 'fc-099',
+    course: 'forms',
+    front: 'What is the backup contract addendum?',
+    back: 'Used when a buyer submits an offer on a property that is already under contract. The backup contract becomes effective when the first contract terminates. The buyer has the right to terminate the backup contract at any time before it becomes the primary contract. Earnest money is not required until the backup contract becomes effective.',
+  },
+  {
+    id: 'fc-121',
+    course: 'forms',
+    front: 'What is Paragraph 9 (Closing) of the TREC contract?',
+    back: 'Specifies the closing date and location. Closing is typically at a title company. The closing date is a deadline, not a firm appointment. If either party cannot close by the specified date, the other party can exercise remedies. Possession is typically delivered at closing (unless otherwise specified in ¶10). Title company is agreed upon by both parties.',
+  },
+  {
+    id: 'fc-122',
+    course: 'forms',
+    front: 'What is the TREC Residential Condominium Contract?',
+    back: 'A separate TREC promulgated form specifically for condominium purchases. Similar structure to the One to Four Family contract but includes provisions specific to condominiums: declaration and bylaws review, assessment disclosures, common area information, and the buyer\'s right to review association documents. Buyer has a right to receive and review the resale certificate.',
+  },
+  {
+    id: 'fc-123',
+    course: 'forms',
+    front: 'What is the Short Sale Addendum?',
+    back: 'Used when the seller owes more on the property than the sales price (the lender must approve the sale at a loss). The sale is contingent on the seller\'s lienholder approving the short sale. Either party can terminate if the lienholder has not approved within a specified number of days. The buyer\'s earnest money is refundable if the lienholder does not approve.',
   },
 
   // === REAL ESTATE FINANCE ===
@@ -266,20 +785,20 @@ export const FLASHCARDS = [
     id: 'fc-100',
     course: 'finance',
     front: 'What are the parties in a Deed of Trust? (BLT)',
-    back: 'Borrower (Trustor) — the person who borrows money. Lender (Beneficiary) — the entity that lends money. Trustee — holds bare legal title and has exactly 2 jobs: (1) release the lien when the loan is paid off, and (2) conduct the foreclosure sale if the borrower defaults.',
+    back: 'Borrower (Trustor) - the person who borrows money. Lender (Beneficiary) - the entity that lends money. Trustee - holds bare legal title and has exactly 2 jobs: (1) release the lien when the loan is paid off, and (2) conduct the foreclosure sale if the borrower defaults.',
     examTip: 'BLT mnemonic. Trustee = exactly 2 jobs.',
   },
   {
     id: 'fc-101',
     course: 'finance',
     front: 'What is the difference between the primary and secondary mortgage markets?',
-    back: 'Primary Market: where borrowers and lenders originate loans directly. Secondary Market: where existing loans are bought and sold as investments. Key players: Fannie Mae (FNMA) — buys conventional loans. Freddie Mac (FHLMC) — buys conventional loans. Ginnie Mae (GNMA) — guarantees FHA/VA loan pools.',
+    back: 'Primary Market: where borrowers and lenders originate loans directly. Secondary Market: where existing loans are bought and sold as investments. Key players: Fannie Mae (FNMA) - buys conventional loans. Freddie Mac (FHLMC) - buys conventional loans. Ginnie Mae (GNMA) - guarantees FHA/VA loan pools.',
   },
   {
     id: 'fc-102',
     course: 'finance',
     front: 'FHA loan key features?',
-    back: 'Government-insured (not government-made). Low down payment: 3.5% minimum. Requires MIP (Mortgage Insurance Premium) — both upfront (1.75% of loan) and annual. Property must meet FHA minimum property standards. Assumable with lender approval. No prepayment penalty.',
+    back: 'Government-insured (not government-made). Low down payment: 3.5% minimum. Requires MIP (Mortgage Insurance Premium) - both upfront (1.75% of loan) and annual. Property must meet FHA minimum property standards. Assumable with lender approval. No prepayment penalty.',
   },
   {
     id: 'fc-103',
@@ -291,7 +810,7 @@ export const FLASHCARDS = [
     id: 'fc-104',
     course: 'finance',
     front: 'What is RESPA?',
-    back: 'Real Estate Settlement Procedures Act — federal law governing residential mortgage transactions. Requires: Loan Estimate within 3 business days of application. Closing Disclosure at least 3 business days before closing. Prohibits: kickbacks and unearned referral fees between settlement service providers.',
+    back: 'Real Estate Settlement Procedures Act - federal law governing residential mortgage transactions. Requires: Loan Estimate within 3 business days of application. Closing Disclosure at least 3 business days before closing. Prohibits: kickbacks and unearned referral fees between settlement service providers.',
   },
   {
     id: 'fc-105',
@@ -303,7 +822,7 @@ export const FLASHCARDS = [
     id: 'fc-106',
     course: 'finance',
     front: 'What is TILA (Truth in Lending Act)?',
-    back: 'Federal law (Regulation Z) requiring lenders to disclose the true cost of credit to borrowers. Key disclosures: APR (Annual Percentage Rate), total finance charge, and total of payments. Gives borrowers a 3-day right of rescission for refinances (not purchases). Regulates advertising — if one trigger term is used (e.g., specific rate), all terms must be disclosed.',
+    back: 'Federal law (Regulation Z) requiring lenders to disclose the true cost of credit to borrowers. Key disclosures: APR (Annual Percentage Rate), total finance charge, and total of payments. Gives borrowers a 3-day right of rescission for refinances (not purchases). Regulates advertising - if one trigger term is used (e.g., specific rate), all terms must be disclosed.',
   },
   {
     id: 'fc-107',
@@ -317,5 +836,130 @@ export const FLASHCARDS = [
     course: 'finance',
     front: 'What is the difference between conventional and government loans?',
     back: 'Conventional loans: not government-backed; typically require 20% down or PMI (Private Mortgage Insurance); conforming loans meet Fannie Mae/Freddie Mac guidelines. Government loans: backed by a government agency (FHA = insured, VA = guaranteed, USDA = guaranteed); generally have lower down payment requirements and more flexible qualifying criteria.',
+  },
+  // --- More Forms cards ---
+  {
+    id: 'fc-148',
+    course: 'forms',
+    front: 'What is Paragraph 5 (Earnest Money) of the TREC contract?',
+    back: 'Specifies the amount of earnest money and to whom it will be delivered (typically the title company). Must be delivered within 3 days after the effective date. If the buyer fails to deposit earnest money, the seller can terminate the contract. Earnest money is NOT the same as the option fee - they have different purposes and different recipients.',
+  },
+  {
+    id: 'fc-149',
+    course: 'forms',
+    front: 'What is the TREC Farm and Ranch Contract?',
+    back: 'A separate TREC promulgated form for rural/agricultural properties. Includes provisions not in the residential contract: reservations of water, minerals, and timber rights; surface leases; farm and ranch improvements; agricultural exemptions; and water wells. Also addresses access roads and fencing.',
+  },
+  {
+    id: 'fc-150',
+    course: 'forms',
+    front: 'What are the buyer\'s obligations during the option period?',
+    back: 'The buyer pays a non-refundable option fee directly to the seller (not the title company). During the option period, the buyer typically: (1) Conducts property inspections. (2) Reviews the survey. (3) Reviews title commitment. (4) Completes due diligence. The buyer can terminate for ANY reason during this period. If the buyer terminates, the seller keeps the option fee but must return the earnest money.',
+  },
+
+  // --- Additional Finance cards ---
+  {
+    id: 'fc-109',
+    course: 'finance',
+    front: 'What is the difference between a promissory note and a deed of trust?',
+    back: 'Promissory Note: the borrower\'s personal promise to repay the debt - it is the evidence of the debt. It is NOT recorded. Deed of Trust: the security instrument that pledges the property as collateral for the note - it IS recorded. The note creates the obligation; the deed of trust provides the security. Without the note, the deed of trust has no effect.',
+  },
+  {
+    id: 'fc-124',
+    course: 'finance',
+    front: 'What are the key lending institutions in real estate?',
+    back: 'Savings Associations (S&Ls): historically the largest source of residential mortgage funds. Commercial Banks: short-term and construction loans; also do residential lending. Mortgage Bankers: originate loans and sell them to the secondary market (they service the loans). Mortgage Brokers: intermediaries who match borrowers with lenders but do not fund loans themselves. Credit Unions: offer competitive rates to members.',
+  },
+  {
+    id: 'fc-125',
+    course: 'finance',
+    front: 'What is PMI (Private Mortgage Insurance)?',
+    back: 'Insurance required on conventional loans when the down payment is less than 20% (LTV > 80%). Protects the LENDER (not the borrower) if the borrower defaults. The borrower pays the premium. Under the Homeowners Protection Act (HPA), PMI must be automatically terminated when the loan balance reaches 78% of original value, and can be requested at 80%.',
+  },
+  {
+    id: 'fc-126',
+    course: 'finance',
+    front: 'What is the difference between Fannie Mae, Freddie Mac, and Ginnie Mae?',
+    back: 'Fannie Mae (FNMA): government-sponsored enterprise (GSE); buys conventional conforming loans. Freddie Mac (FHLMC): GSE; also buys conventional conforming loans (created to provide competition to Fannie Mae). Ginnie Mae (GNMA): government-OWNED; does NOT buy loans - instead, it GUARANTEES mortgage-backed securities (MBS) backed by FHA, VA, and USDA loans. Ginnie Mae carries the full faith and credit of the U.S. government.',
+  },
+  {
+    id: 'fc-127',
+    course: 'finance',
+    front: 'What is a conforming vs. non-conforming loan?',
+    back: 'Conforming Loan: meets Fannie Mae/Freddie Mac guidelines (loan limits, credit standards, LTV ratios). Can be sold on the secondary market to the GSEs. Non-Conforming Loan: does not meet GSE guidelines. Jumbo Loan: exceeds the conforming loan limit (currently $766,550 in most areas). Subprime Loan: extended to borrowers with poor credit. Non-conforming loans typically have higher interest rates.',
+  },
+  {
+    id: 'fc-128',
+    course: 'finance',
+    front: 'What is an escrow (impound) account?',
+    back: 'An account held by the lender to pay property taxes and insurance on behalf of the borrower. The borrower pays 1/12 of the annual tax and insurance amounts with each monthly mortgage payment. The lender makes the payments when they become due. Required for most FHA and VA loans. RESPA limits the amount lenders can hold in escrow (maximum 2-month cushion).',
+  },
+  {
+    id: 'fc-129',
+    course: 'finance',
+    front: 'What is the loan-to-value (LTV) ratio?',
+    back: 'LTV = Loan Amount ÷ Appraised Value (or purchase price, whichever is LOWER). Example: $180,000 loan ÷ $200,000 value = 90% LTV. Higher LTV = more risk to the lender = PMI required (if conventional and LTV > 80%). FHA minimum LTV: 96.5% (3.5% down). VA: up to 100% LTV (0% down).',
+  },
+  {
+    id: 'fc-130',
+    course: 'finance',
+    front: 'What are discount points vs. origination points?',
+    back: 'Discount Points: prepaid interest paid at closing to "buy down" the interest rate. 1 point = 1% of the loan amount. More points = lower rate. Tax-deductible for the borrower. Origination Points (Fee): charged by the lender for processing the loan. Also 1 point = 1% of the loan amount. NOT the same as discount points - origination fees cover the lender\'s administrative costs.',
+  },
+  {
+    id: 'fc-131',
+    course: 'finance',
+    front: 'What is the difference between a fixed-rate and an adjustable-rate mortgage (ARM)?',
+    back: 'Fixed-Rate: interest rate stays the same for the entire loan term; predictable payments; most popular for residential. ARM: interest rate adjusts periodically based on an index (e.g., SOFR) plus a margin. Features: initial rate (teaser rate), adjustment period, rate caps (periodic and lifetime), and payment cap. ARMs have lower initial rates but carry the risk of future increases.',
+  },
+  {
+    id: 'fc-132',
+    course: 'finance',
+    front: 'What is ECOA (Equal Credit Opportunity Act)?',
+    back: 'Federal law (Regulation B) prohibiting discrimination in lending based on: race, color, religion, national origin, sex, marital status, age, receipt of public assistance, or good-faith exercise of rights under the Consumer Credit Protection Act. Lenders must provide written notice of adverse action within 30 days and state specific reasons for denial.',
+  },
+  {
+    id: 'fc-133',
+    course: 'finance',
+    front: 'What is the right of rescission under TILA?',
+    back: 'Borrowers have a 3-business-day right to cancel (rescind) certain loan transactions. Applies to: refinances, home equity loans, and HELOCs. Does NOT apply to: purchase money loans (buying a new home). The 3-day period begins after: (1) closing, (2) delivery of the TILA disclosures, and (3) delivery of the notice of right to rescind - whichever is LAST.',
+    examTip: 'Purchase loans are NOT subject to the right of rescission.',
+  },
+  {
+    id: 'fc-134',
+    course: 'finance',
+    front: 'What is the difference between assumption and "subject to" financing?',
+    back: 'Assumption: buyer formally takes over the seller\'s existing loan with lender approval; buyer becomes personally liable for the debt. Subject To: buyer takes title but the seller\'s loan stays in the seller\'s name; buyer makes payments but is NOT personally liable. Most conventional loans have due-on-sale clauses preventing both without lender consent. FHA and VA loans may be assumable.',
+  },
+  {
+    id: 'fc-135',
+    course: 'finance',
+    front: 'What is a USDA (Rural Development) loan?',
+    back: 'Government-guaranteed loan for eligible rural properties. Key features: 0% down payment, below-market interest rates, income limits apply (household income must be ≤115% of area median income). Property must be in a USDA-eligible rural area. Requires a guarantee fee (similar to VA funding fee). Available for primary residences only - not investment properties.',
+  },
+  {
+    id: 'fc-136',
+    course: 'finance',
+    front: 'What is the Closing Disclosure (CD)?',
+    back: 'Required by TRID (TILA-RESPA Integrated Disclosure) rules. Must be provided to the borrower at least 3 BUSINESS days before closing. Details all loan terms, projected payments, closing costs, and cash needed to close. Replaces the old HUD-1 Settlement Statement for most residential transactions. If certain changes occur after the CD is issued, a new 3-day waiting period may be triggered.',
+  },
+  {
+    id: 'fc-137',
+    course: 'finance',
+    front: 'What is the Loan Estimate (LE)?',
+    back: 'Required by TRID rules. The lender must provide the LE within 3 BUSINESS days of receiving the loan application. Details estimated loan terms, monthly payment, closing costs, and other costs. Replaces the old Good Faith Estimate (GFE). The borrower uses the LE to compare offers from different lenders. Certain fees listed on the LE are subject to tolerance limits (0%, 10%, or unlimited).',
+  },
+  {
+    id: 'fc-138',
+    course: 'finance',
+    front: 'What is the Texas Home Equity Loan (Section 50(a)(6))?',
+    back: 'Texas Constitution strictly regulates home equity loans. Key rules: (1) Combined LTV cannot exceed 80% of fair market value. (2) Only one home equity loan at a time on a homestead. (3) Fees cannot exceed 3% of the loan amount. (4) Borrower has 3-day right of rescission. (5) Cannot close until 12 days after application. (6) Lender cannot require additional collateral. (7) Foreclosure requires court order (judicial).',
+    examTip: 'Texas home equity loans require JUDICIAL foreclosure - an exception to Texas\'s normal non-judicial process.',
+  },
+  {
+    id: 'fc-139',
+    course: 'finance',
+    front: 'What are the qualifying ratios for mortgage loans?',
+    back: 'Front-End (Housing) Ratio: monthly housing expense ÷ gross monthly income. Back-End (Total Debt) Ratio: total monthly debt payments ÷ gross monthly income. Conventional: typically 28%/36%. FHA: 31%/43% (may allow higher with compensating factors). VA: no front-end ratio; 41% back-end. Housing expense includes: PITI (Principal, Interest, Taxes, Insurance) + HOA + MI.',
   },
 ];

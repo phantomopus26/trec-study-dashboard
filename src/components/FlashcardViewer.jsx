@@ -1,4 +1,4 @@
-import { useState, useMemo, useCallback } from 'react';
+import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import { ChevronLeft, ChevronRight, RotateCw, Shuffle, BookOpen } from 'lucide-react';
 import { FLASHCARDS } from '../data/flashcards';
 import { COURSES } from '../data/courses';
@@ -10,22 +10,23 @@ export default function FlashcardViewer() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [shuffled, setShuffled] = useState(false);
+  const cardRef = useRef(null);
 
+  // Build (optionally shuffled) card list
   const filteredCards = useMemo(() => {
-    const cards =
+    const base =
       selectedCourse === 'all'
         ? [...FLASHCARDS]
         : FLASHCARDS.filter((fc) => fc.course === selectedCourse);
     if (shuffled) {
-      // Fisher-Yates shuffle (creates new array)
-      const arr = [...cards];
+      const arr = [...base];
       for (let i = arr.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [arr[i], arr[j]] = [arr[j], arr[i]];
       }
       return arr;
     }
-    return cards;
+    return base;
   }, [selectedCourse, shuffled]);
 
   const card = filteredCards[currentIndex] || null;
@@ -48,12 +49,39 @@ export default function FlashcardViewer() {
     setFlipped(false);
   };
 
-  // Reset index when course changes
   const handleCourseChange = (courseId) => {
     setSelectedCourse(courseId);
     setCurrentIndex(0);
     setFlipped(false);
   };
+
+  // Keyboard shortcuts: Space = flip, ArrowLeft = prev, ArrowRight = next
+  // Use refs so the listener registers once and never re-attaches on card change
+  const indexRef = useRef(currentIndex);
+  indexRef.current = currentIndex;
+  const lengthRef = useRef(filteredCards.length);
+  lengthRef.current = filteredCards.length;
+
+  useEffect(() => {
+    const handleKey = (e) => {
+      // Ignore if focus is on an input/button to avoid double-firing
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+      if (e.key === ' ' || e.code === 'Space') {
+        e.preventDefault();
+        setFlipped((f) => !f);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        setFlipped(false);
+        setCurrentIndex((prev) => Math.max(0, prev - 1));
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        setFlipped(false);
+        setCurrentIndex((prev) => Math.min(prev + 1, lengthRef.current - 1));
+      }
+    };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
 
   if (!card) {
     return (
@@ -66,6 +94,11 @@ export default function FlashcardViewer() {
 
   return (
     <div className="space-y-4">
+      {/* Keyboard hint */}
+      <p className="text-xs text-slate-500 text-center">
+        Space to flip · ← → to navigate
+      </p>
+
       {/* Course filter */}
       <div className="flex flex-wrap items-center gap-2">
         <button
@@ -106,37 +139,64 @@ export default function FlashcardViewer() {
         })}
       </div>
 
-      {/* Flashcard */}
+      {/* Flip card — 3D CSS animation */}
       <div
-        onClick={() => setFlipped(!flipped)}
-        className="relative cursor-pointer rounded-xl border border-slate-700 bg-slate-800/50 min-h-[280px] flex flex-col justify-center p-8 hover:border-slate-600 transition-all duration-200 select-none"
+        ref={cardRef}
+        role="button"
+        tabIndex={0}
+        onClick={() => setFlipped((f) => !f)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            setFlipped((f) => !f);
+          }
+        }}
+        className="flip-card cursor-pointer select-none"
+        style={{ minHeight: '280px' }}
       >
-        {/* Course badge */}
-        {course && (
-          <span
-            className="absolute top-4 left-4 text-xs font-medium px-2 py-0.5 rounded-full"
-            style={{
-              color: course.color,
-              backgroundColor: `${course.color}15`,
-            }}
-          >
-            {course.shortTitle}
-          </span>
-        )}
-
-        {/* Flip indicator */}
-        <span className="absolute top-4 right-4 text-xs text-slate-500">
-          {flipped ? 'Answer' : 'Question'} · Click to flip
-        </span>
-
-        {/* Card content */}
-        <div className="text-center max-w-2xl mx-auto">
-          {!flipped ? (
-            <h3 className="text-lg font-semibold text-slate-100 leading-relaxed">
+        <div className={`flip-card-inner${flipped ? ' is-flipped' : ''}`} style={{ minHeight: '280px' }}>
+          {/* Front */}
+          <div className="flip-card-front rounded-xl border border-slate-700 bg-slate-800/60 flex flex-col justify-center p-8 hover:border-slate-600 transition-colors">
+            {course && (
+              <span
+                className="absolute top-4 left-4 text-xs font-medium px-2 py-0.5 rounded-full"
+                style={{
+                  color: course.color,
+                  backgroundColor: `${course.color}15`,
+                  position: 'absolute',
+                }}
+              >
+                {course.shortTitle}
+              </span>
+            )}
+            <span className="absolute top-4 right-4 text-xs text-slate-500" style={{ position: 'absolute' }}>
+              Question · click or space to flip
+            </span>
+            <h3 className="text-lg font-semibold text-slate-100 leading-relaxed text-center max-w-2xl mx-auto">
               {card.front}
             </h3>
-          ) : (
-            <div className="space-y-3">
+          </div>
+
+          {/* Back */}
+          <div className="flip-card-back rounded-xl border border-blue-500/30 bg-slate-800/70 flex flex-col justify-center p-8">
+            {course && (
+              <span
+                className="text-xs font-medium px-2 py-0.5 rounded-full mb-4 self-start"
+                style={{
+                  color: course.color,
+                  backgroundColor: `${course.color}15`,
+                }}
+              >
+                {course.shortTitle}
+              </span>
+            )}
+            <span
+              className="text-xs text-blue-400 self-end mb-2"
+              style={{ position: 'absolute', top: '1rem', right: '1rem' }}
+            >
+              Answer · click or space to flip
+            </span>
+            <div className="space-y-3 max-w-2xl mx-auto w-full">
               <p className="text-base text-slate-200 leading-relaxed whitespace-pre-line">
                 {card.back}
               </p>
@@ -148,7 +208,7 @@ export default function FlashcardViewer() {
                 </div>
               )}
             </div>
-          )}
+          </div>
         </div>
       </div>
 
@@ -164,22 +224,22 @@ export default function FlashcardViewer() {
         </button>
 
         <div className="flex items-center gap-3">
-          <span className="text-sm text-slate-400 tabular-nums">
-            {currentIndex + 1} / {filteredCards.length}
+          <span className="text-sm text-slate-400 tabular-nums font-medium">
+            {currentIndex + 1} of {filteredCards.length}
           </span>
           <button
             onClick={handleShuffle}
             className={`p-2 rounded-lg transition-colors ${
               shuffled
-                ? 'text-yellow-400 bg-yellow-500/10'
+                ? 'text-yellow-400 bg-yellow-500/10 border border-yellow-500/20'
                 : 'text-slate-500 hover:text-slate-300 hover:bg-slate-700/50'
             }`}
-            title={shuffled ? 'Unshuffle' : 'Shuffle'}
+            title={shuffled ? 'Unshuffle' : 'Shuffle cards'}
           >
             <Shuffle size={16} />
           </button>
           <button
-            onClick={() => setFlipped(!flipped)}
+            onClick={() => setFlipped((f) => !f)}
             className="p-2 rounded-lg text-slate-500 hover:text-slate-300 hover:bg-slate-700/50 transition-colors"
             title="Flip card"
           >

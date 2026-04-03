@@ -26,7 +26,7 @@ export const CORRECTIONS = [
     id: 'recovery-trust-limits',
     topic: 'Recovery Trust Account',
     wrong: 'Various incorrect limits',
-    correct: '$125,000 per lawsuit / $250,000 per license number',
+    correct: '$125,000 per transaction / $250,000 per license number',
     source: 'Law of Agency textbook',
     priority: 'high',
   },

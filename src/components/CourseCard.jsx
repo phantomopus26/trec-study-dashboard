@@ -20,44 +20,65 @@ export default function CourseCard({ course, chapterStages, examPassed, onChapte
   const examProgress = examPassed ? 1 : 0;
   const overallPct = Math.round((chapterProgress * 80 + examProgress * 20));
 
+  const isFullyComplete = completedChapters === totalChapters && examPassed;
+
   return (
     <div
-      className="rounded-xl border border-slate-700/80 bg-slate-800/40 overflow-hidden transition-all duration-200"
+      className={`rounded-xl border overflow-hidden transition-all duration-200 shadow-md shadow-black/20 ${
+        isFullyComplete
+          ? 'border-emerald-700/40 bg-emerald-900/10'
+          : 'border-slate-700/60 bg-slate-800/35'
+      }`}
       style={{ borderLeftWidth: 3, borderLeftColor: course.color }}
     >
-      {/* Header */}
+      {/* Header row */}
       <button
         onClick={() => setExpanded(!expanded)}
-        className="w-full flex items-center gap-4 p-4 hover:bg-slate-700/30 transition-colors"
+        aria-expanded={expanded}
+        className="w-full flex items-center gap-4 px-4 py-3.5 hover:bg-slate-700/25 transition-colors text-left"
       >
-        <div className="flex-1 text-left">
-          <h3 className="font-semibold text-slate-100">{course.title}</h3>
-          <p className="text-xs text-slate-400 mt-0.5">
-            {course.hours} hrs · {completedChapters}/{totalChapters} chapters
-            {inProgressChapters > 0 && ` · ${inProgressChapters} in progress`}
+        {/* Color dot */}
+        <div
+          className="w-2.5 h-2.5 rounded-full shrink-0"
+          style={{ backgroundColor: course.color, boxShadow: `0 0 0 2px ${course.color}50, 0 0 0 3px transparent` }}
+        />
+
+        <div className="flex-1 min-w-0">
+          <h3 className="font-semibold text-slate-100 text-sm leading-snug">{course.title}</h3>
+          <p className="text-xs text-slate-500 mt-0.5">
+            {course.hours} hrs ·{' '}
+            <span className={completedChapters === totalChapters ? 'text-emerald-500' : 'text-slate-400'}>
+              {completedChapters}/{totalChapters} chapters
+            </span>
+            {inProgressChapters > 0 && (
+              <span className="text-yellow-500/80"> · {inProgressChapters} in progress</span>
+            )}
           </p>
         </div>
 
         <div className="flex items-center gap-3 shrink-0">
-          <span className="text-sm font-medium tabular-nums" style={{ color: course.color }}>
+          <span
+            className="text-sm font-bold tabular-nums"
+            style={{ color: overallPct === 100 ? '#22c55e' : course.color }}
+          >
             {overallPct}%
           </span>
           {expanded ? (
-            <ChevronUp size={18} className="text-slate-400" />
+            <ChevronUp size={16} className="text-slate-500" />
           ) : (
-            <ChevronDown size={18} className="text-slate-400" />
+            <ChevronDown size={16} className="text-slate-500" />
           )}
         </div>
       </button>
 
-      {/* Progress bar (always visible) */}
-      <div className="px-4 pb-3">
+      {/* Progress bar — always visible */}
+      <div className="px-4 pb-3.5">
         <ProgressBar value={overallPct} color={course.color} />
       </div>
 
       {/* Expanded chapter list */}
       {expanded && (
-        <div className="border-t border-slate-700/50 px-2 py-2 space-y-0.5">
+        <div className="border-t border-slate-700/40 pt-1 pb-2 space-y-0.5 bg-slate-900/20">
           {course.chapters.map((ch) => (
             <ChapterTracker
               key={ch.id}
@@ -68,18 +89,22 @@ export default function CourseCard({ course, chapterStages, examPassed, onChapte
           ))}
 
           {/* Course exam toggle */}
-          <div className="border-t border-slate-700/30 mt-2 pt-2 px-3">
+          <div className="mx-3 mt-2 pt-2 border-t border-slate-700/40">
             <button
               onClick={() => onExamToggle(course.id)}
-              className="flex items-center gap-2 w-full py-2 hover:text-emerald-400 transition-colors"
+              className={`flex items-center gap-2 w-full py-2 px-1 rounded-lg transition-colors ${
+                examPassed
+                  ? 'text-emerald-400 hover:bg-emerald-500/10'
+                  : 'text-slate-400 hover:text-slate-200 hover:bg-slate-700/40'
+              }`}
             >
               {examPassed ? (
-                <CheckCircle2 size={18} className="text-emerald-400" />
+                <CheckCircle2 size={17} className="text-emerald-400 shrink-0" />
               ) : (
-                <Circle size={18} className="text-slate-500" />
+                <Circle size={17} className="text-slate-600 shrink-0" />
               )}
-              <span className={`text-sm font-medium ${examPassed ? 'text-emerald-400' : 'text-slate-400'}`}>
-                Course Final Exam {examPassed ? '— Passed' : ''}
+              <span className="text-sm font-medium">
+                Course Final Exam{examPassed ? ' — Passed' : ''}
               </span>
             </button>
           </div>

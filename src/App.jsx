@@ -18,7 +18,20 @@ function buildInitialState() {
 export default function App() {
   const [state, setState] = useState(() => {
     const saved = loadState();
-    if (saved && saved.chapters) return saved;
+    if (saved && saved.chapters) {
+      // Merge saved state with current course data: keep progress for matching
+      // IDs, initialize new/missing ones to defaults
+      const fresh = buildInitialState();
+      return {
+        ...saved,
+        chapters: { ...fresh.chapters, ...Object.fromEntries(
+          Object.entries(saved.chapters).filter(([id]) => id in fresh.chapters)
+        ) },
+        exams: { ...fresh.exams, ...Object.fromEntries(
+          Object.entries(saved.exams).filter(([id]) => id in fresh.exams)
+        ) },
+      };
+    }
     return buildInitialState();
   });
 

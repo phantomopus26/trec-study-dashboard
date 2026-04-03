@@ -1,6 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
+  // darkMode 'class' kept intentionally — dark is always-on via <html class="dark">,
+  // but the config enables dark: variants for future light-mode toggle support.
   darkMode: 'class',
   theme: {
     extend: {
